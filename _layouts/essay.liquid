@@ -79,6 +79,7 @@ layout: default
                 for (let i = 0; i < hyperlinkList.length; i++) {
                     hyperlinkList[i].style.background = "none";
                     hyperlinkList[i].style.fontWeight = "normal";
+                    hyperlinkList[i].style.textDecoration = "underline";
                 }
                 const commentList = document.getElementsByClassName("popup-comment");
                 for (let i = 0; i < commentList.length; i++) {
@@ -108,6 +109,7 @@ layout: default
                 for (let i = 0; i < hyperlinkList.length; i++) {
                     hyperlinkList[i].style.background = "#eed3e2";
                     hyperlinkList[i].style.fontWeight = "bold";
+                    hyperlinkList[i].style.textDecoration = "none";
                 }
                 const commentList = document.getElementsByClassName("popup-comment");
                 for (let i = 0; i < commentList.length; i++) {
@@ -200,6 +202,11 @@ layout: default
 
     <!-- Looks for which track(s) a page is a part of, then initializes colored next/previous page buttons as appropriate for each track -->
     <section class="next-previous-page-buttons">
+        <div class="tutorial-track">
+            {% if page.tutorial-track %}
+                {% include buttons/nightlife_next_page.html %}
+            {% endif %}
+        </div>
         <div class="esports-track">
             {% if page.esports-track %}
                 {% if page.next-esports-page and page.previous-esports-page %}
