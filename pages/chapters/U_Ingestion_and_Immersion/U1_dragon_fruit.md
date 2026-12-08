@@ -11,7 +11,7 @@ tags: []
 </style>
 
 <body>
-    <p>It was a chilly February evening – chilly, at least, for <a class="popup-hyperlink" data-bs-toggle="popover" data-bs-html="true" data-bs-title="Explore Further" data-bs-content="<a href='/Sonic-Unreal/los-angeles'>Los Angeles</a>" style="text-decoration: underline; font-weight: bold;">Los Angeles</a>. I stood at the entrance of the famous Catch One nightclub, a bastion of queer of color community organizing and one of the strongholds of early AIDS activism in LA[[ Link to Page D8]]. It was a fitting venue for tonight’s event, a historic building for a historic occasion.[[ CATCH ONE]
+    <p>It was a chilly February evening – chilly, at least, for <a class="popup-hyperlink" data-bs-toggle="popover" data-bs-html="true" data-bs-title="Explore Further" data-bs-content="<a href='/Sonic-Unreal/los-angeles'>Los Angeles</a>" style="font-weight: bold;">Los Angeles</a>. I stood at the entrance of the famous Catch One nightclub, a bastion of queer of color community organizing and one of the strongholds of early AIDS activism in LA[[ Link to Page D8]]. It was a fitting venue for tonight’s event, a historic building for a historic occasion.[[ CATCH ONE]
 
 [For more on the history of Catch One, see:]
 

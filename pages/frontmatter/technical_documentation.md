@@ -14,4 +14,4 @@ Fonts used:
 - **Recently visited pages display**: Mulish - Designed by Vernon Adams, Cyreal, and Jacques Le Bailly. Used under SIL Open Font License, Version 1.1. Available at https://fonts.google.com/specimen/Mulish
 
 Assets:
-- Icons from [UXWing](https://uxwing.com)
+- Forward and backward arrow icons on image carousels are by Google Inc. from IconScout, used under an Apache 2.0 License.
