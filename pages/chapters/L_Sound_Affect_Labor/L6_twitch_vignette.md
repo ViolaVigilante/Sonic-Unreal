@@ -1,7 +1,7 @@
 --- 
 layout: essay
-title : Twitch Vignette
-permalink: /twitch-vignette
+title : Spectatorship on Twitch
+permalink: /spectatorship-on-twitch
 hide: true
 method-sidebar: false
 tags: []
