@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Track Hub
-permalink: /track_hub
+permalink: /track-hub
 hide: true
 ---
 <head>
