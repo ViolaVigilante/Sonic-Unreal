@@ -358,7 +358,7 @@ details {
     cursor: pointer;
     background: #d2d8da;
     color: black;
-    z-index: 1;
+    z-index: 1000;
 }
 
 /* The actual popup (appears on top) */
@@ -369,9 +369,9 @@ details {
     color: #fff;
     text-align: center;
     border-radius: 6px;
-    padding: 8px 0;
+    padding: 8px 8px;
     position: absolute;
-    z-index: 1;
+    z-index: 1000;
     bottom: 125%;
     left: 50%;
     transform: translate(-50%)
@@ -391,6 +391,63 @@ details {
 
 /* Toggle this class when clicking on the popup container (hide and show the popup) */
 .popup-citation .show {
+    visibility: visible;
+    -webkit-animation: fadeIn 1s;
+    animation: fadeIn 1s
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity:1 ;}
+}
+
+/* Separate class for citation popups within method overlays to ensure that the entire popup is contained within the width of the overlay */
+.popup-citation-method {
+    text-decoration: none;
+    position: relative;
+    display: inline;
+    cursor: pointer;
+    background: #d2d8da;
+    color: black;
+    z-index: 1000;
+}
+
+/* The actual popup (appears on top) */
+.popup-citation-method .popuptext {
+    visibility: hidden;
+    width: 350px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px 8px;
+    position: absolute;
+    z-index: 1000;
+    bottom: 125%;
+    left: 250%;
+    transform: translate(-50%)
+}
+
+/* Popup arrow */
+.popup-citation-method .popuptext::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #555 transparent transparent transparent;
+}
+
+/* Toggle this class when clicking on the popup container (hide and show the popup) */
+.popup-citation-method .show {
     visibility: visible;
     -webkit-animation: fadeIn 1s;
     animation: fadeIn 1s

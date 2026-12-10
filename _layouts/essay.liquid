@@ -157,7 +157,7 @@ layout: default
         {% capture method_content %}{% include {{ method_file }} %}{% endcapture %}
 
         <!-- Bootstrap Offcanvas for Method -->
-        <div class="method-button-container" style="position: fixed; right: 4%; bottom: 50%; z-index: 1000;">
+        <div class="method-button-container" style="position: fixed; right: 4%; bottom: 50%; z-index: 100;">
             <button class="method-button" type="button" data-bs-toggle="offcanvas" data-bs-target="#method-text" aria-controls="method-text">
                 <img src="{{ '/assets/img/disco_button.png' | relative_url }}" alt="Method button">
                 <span class="method-label">Method</span>
@@ -175,7 +175,7 @@ layout: default
     {% endif %}
 
     <!-- Bootstrap Offcanvas for breadcrumbs -->
-    <div class="breadcrumb-button-container" style="position: fixed; left: 2%; bottom: 5%; z-index: 1000;">
+    <div class="breadcrumb-button-container" style="position: fixed; left: 2%; bottom: 5%; z-index: 100;">
         <button class="breadcrumb-button" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
             Recently Visited Pages
         </button>
