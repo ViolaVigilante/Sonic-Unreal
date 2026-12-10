@@ -4,6 +4,7 @@ title : Esports & Virtual Worlds
 permalink: /esports-and-virtual-worlds
 hide: true
 method-sidebar: false
+feature-img: assets\img\page_titles\11.14.2026_worlds_opening_ceremony.jpg
 tags: []
 ---
 
